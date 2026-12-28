@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="24dp" android:fitsSystemWindows="true">
+  <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="20sp"/>
+  <Button android:id="@+id/overlay" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="1. Allow floating bubble"/>
+  <Button android:id="@+id/access" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="2. Allow notification access"/>
+  <Button android:id="@+id/start" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="START"/>
+  <Button android:id="@+id/pause" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="PAUSE"/>
+  <Button android:id="@+id/stop" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="STOP"/>
+</LinearLayout>
